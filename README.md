@@ -6,7 +6,7 @@ Este é um projeto desenvolvido a partir de um desafio do Frontend Mentor, com f
 
 ## 🔗 Links
 
-* 💻 **Repositório:** https://github.com/seu-usuario/seu-repositorio
+* 💻 **Repositório:** https://suellenmmarques.github.io/3columnpreviewcardcomponent/
   
 ---
 
