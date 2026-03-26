@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lexend Deca", sans-serif;
+}
+
+/*font-family: "Big Shoulders", sans-serif;*/
+:root {
+    --colors-gold-500: hsl(31, 77%, 52%);
+    --colors-cyan-800: hsl(184, 100%, 22%);
+    --colors-green-950: hsl(179, 100%, 13%);
+    --colors-white: #fff;
+    --colors-gray-100: #F2F2F2;
+
+    --spacing-100: 0.5rem;
+    --spacing-300: 1.5rem;
+    --spacing-400: 2rem;
+    --spacing-500: 2.5rem;
+    --spacing-600: 3rem;
+    --spacing-1000: 5rem;
+}
+
+body {
+    background-color: var(--colors-gray-100);
+}
+
+.wrapper {
+    margin: 5.5rem var(--spacing-300) var(--spacing-600) var(--spacing-300);
+    border-radius: 0.5rem;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: var(--spacing-600);
+}
+
+.sedans-container {
+    background-color: var(--colors-gold-500);
+    border-radius: .5rem .5rem 0 0;
+}
+
+img {
+    width: 4rem;
+    height: 2.5rem;
+    margin-bottom: var(--spacing-400);
+}
+
+h2 {
+    align-self: stretch;
+    color: var(--colors-gray-100);
+    font-family: "Big Shoulders", sans-serif;
+    font-size: 2.5rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 120%;
+}
+
+p {
+    align-self: stretch;
+    color: var(--colors-white);
+    font-size: 0.9rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 165%;
+    opacity: 0.75;
+    margin: var(--spacing-300) 0;
+}
+
+button {
+    border: none;
+    padding: var(--spacing-100) var(--spacing-400);
+    border-radius: 1.5rem;
+    background-color: var(--colors-gray-100);
+    color: var(--colors-gold-500);
+    font-size: .9rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 165%;
+    margin-top: auto;
+}
+
+.suvs-container {
+    background-color: var(--colors-cyan-800);
+}
+
+.suvs-container button {
+    color: var(--colors-cyan-800);
+}
+
+.luxury-car-container {
+    border-radius: 0 0 0.5rem 0.5rem;
+    background: var(--colors-green-950);
+    margin-bottom: var(--spacing-400);
+}
+
+.luxury-car-container button {
+    color: var(--colors-green-950);
+}
+
+footer {
+    margin: 0 1.5rem 1rem 1.5rem;
+    font-size: .7rem;
+    text-align: center;
+}
+
+footer a {
+    cursor: pointer;
+}
+
+@media screen and (min-width: 768px) {
+    .wrapper {
+        margin: 5.5rem var(--spacing-1000);
+    }
+
+    section {
+        padding: var(--spacing-600) var(--spacing-1000);
+    }
+
+    footer {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .wrapper {
+        margin: 9rem auto 6rem auto;
+        max-width: 1000px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 1fr;
+    }
+
+    section {
+        padding: var(--spacing-600);
+    }
+
+    img {
+        margin-bottom: var(--spacing-500);
+    }
+
+    p {
+        margin-bottom: var(--spacing-1000);
+    }
+
+    button:hover {
+        border: 2px solid var(--colors-white);
+        color: var(--colors-white);
+    }
+
+    .sedans-container {
+        border-radius: .5rem 0 0 .5rem;
+    }
+
+    .sedans-container button:hover{
+        background-color: var(--colors-gold-500);
+    }
+
+    .suvs-container button:hover{
+        background-color: var(--colors-cyan-800);
+    }
+
+    .luxury-car-container {
+        border-radius: 0 .5rem .5rem 0;
+        margin-bottom: 0;
+    }
+
+    .luxury-car-container button:hover{
+        background-color: var(--colors-green-950);
+    }
+
+    footer {
+        font-size: 1.5rem;
+    }
+}
